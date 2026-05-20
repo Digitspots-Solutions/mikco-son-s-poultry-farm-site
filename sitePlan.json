@@ -1,49 +1,42 @@
 {
-  "businessName": "MIKCO & SON'S POULTRY FARM",
-  "industry": "Poultry Manufacturing & Agriculture",
-  "tone": "Professional and trustworthy with warmth",
-  "tagline": "Quality Poultry Products, Fresh from Farm to Table",
+  "businessName": "Tamarau Power Infrastructure Co",
+  "industry": "Oil & Gas / Renewable Energy",
+  "tone": "professional, authoritative, sustainability-focused",
+  "tagline": "Powering Nigeria's Energy Future with Sustainable Solar Solutions",
   "sections": [
     {
       "id": "hero",
-      "name": "Hero Section",
-      "copy": "MIKCO & SON'S POULTRY FARM\n\nYour Trusted Source for Premium Poultry Products in Uyo\n\nFrom our farm to your table, we deliver fresh, healthy poultry products that meet the highest standards of quality. Located in the heart of Uyo, we've been serving families and businesses across Akwa Ibom State with excellence and integrity.\n\nContact Us Today",
-      "imagePrompt": "Wide aerial view of a modern Nigerian poultry farm with neat rows of clean white chicken coops, lush green grass, workers in protective gear tending to healthy chickens, bright sunny day in Akwa Ibom State, professional commercial farming setup, vibrant and prosperous atmosphere",
+      "name": "Hero",
+      "copy": "Tamarau Power Infrastructure Co\n\nLeading the renewable energy revolution in Nigeria with world-class solar power generation solutions. We design, develop, and deploy sustainable energy infrastructure that powers communities and businesses across the nation.\n\nPartner with us to harness the abundant power of the Nigerian sun for reliable, clean, and cost-effective energy solutions.",
+      "imagePrompt": "Photorealistic aerial view of a large-scale solar farm in Nigeria with endless rows of blue photovoltaic panels stretching across red earth terrain under brilliant golden sunshine, modern transmission towers in the background, African landscape with scattered trees on the horizon, professional commercial photography, 8K ultra HD, vibrant and inspiring",
       "layout": "centered"
     },
     {
       "id": "about",
       "name": "About Us",
-      "copy": "Welcome to MIKCO & SON'S POULTRY FARM\n\nEstablished in Uyo, Akwa Ibom State, MIKCO & SON'S POULTRY FARM is a leading poultry manufacturing enterprise dedicated to producing the finest quality poultry products for the Nigerian market. Our farm, strategically located at Atrak by Redeem off Udoekpomkpo by Nwaniba, combines traditional farming values with modern agricultural practices.\n\nWe specialize in raising healthy birds in a clean, well-maintained environment that prioritizes animal welfare and food safety. Our commitment to excellence has made us a trusted name among households, restaurants, hotels, and businesses throughout Uyo and beyond.\n\nAt MIKCO & SON'S, we understand that quality begins at the source. That's why we maintain strict biosecurity measures, use premium feed, and ensure our birds receive the best care from day one. Whether you need fresh chicken, eggs, or day-old chicks, we deliver products you can trust.\n\nOur Values:\n• Quality: We never compromise on the health and quality of our products\n• Integrity: Honest business practices and transparent operations\n• Customer Service: Your satisfaction is our priority\n• Sustainability: Responsible farming that respects our environment",
-      "imagePrompt": "Nigerian poultry farmers in blue coveralls and boots inspecting healthy white broiler chickens in a clean, well-lit modern poultry house, rows of organized feeding systems, professional farming environment in Akwa Ibom, warm natural lighting",
+      "copy": "Tamarau Power Infrastructure Co (also operating as Tamarau Energy Generation Limited) is a pioneering solar project development company committed to transforming Nigeria's energy landscape. Based in Uyo, Akwa Ibom State, we specialize in comprehensive solar power infrastructure development, from initial feasibility studies to full-scale implementation and ongoing operations.\n\nOur expertise spans utility-scale solar farms, commercial and industrial rooftop installations, and hybrid energy solutions that integrate seamlessly with existing power infrastructure. We understand the unique energy challenges facing Nigerian businesses and communities, and we deliver solutions that are reliable, sustainable, and economically viable.\n\nWith deep technical knowledge, strategic partnerships with global technology providers, and an unwavering commitment to excellence, Tamarau Power Infrastructure Co is not just building solar projects—we are building Nigeria's energy independence, one kilowatt at a time.",
+      "imagePrompt": "Professional corporate image showing Nigerian solar engineers in branded safety gear examining solar panel installation blueprints at a construction site, modern solar infrastructure visible in background, bright natural lighting, mix of technical equipment and green landscape, authentic African business setting, high-resolution corporate photography",
       "layout": "split"
     },
     {
       "id": "services",
-      "name": "Our Products & Services",
-      "copy": "What We Offer\n\nFresh Broiler Chickens\nHealthy, well-raised broilers available in various sizes. Perfect for families, parties, restaurants, and hotels. All our chickens are raised with premium feed and strict health protocols.\n\nPoint-of-Lay Pullets\nReady-to-lay birds for farmers and backyard poultry keepers. Healthy, vaccinated, and ready to start producing quality eggs for your farm or home.\n\nDay-Old Chicks\nVigorous, vaccinated day-old chicks (broilers and layers) for commercial and small-scale farmers. We provide healthy stock to start or expand your poultry business.\n\nFresh Eggs\nFarm-fresh eggs collected daily and delivered with care. Available in crates for wholesale or retail. Rich in nutrients and flavor.\n\nLive Birds for Occasions\nSpecial orders for parties, weddings, and festive celebrations. We supply healthy live birds in the quantity you need, when you need them.\n\nPoultry Consultation\nExpert advice on poultry farming, farm setup, disease management, and best practices. We support fellow farmers in achieving success.\n\nBulk Supply\nWe serve hotels, restaurants, supermarkets, and institutions with regular bulk supply. Consistent quality and reliable delivery guaranteed.",
-      "imagePrompt": "Collage-style composition showing various Nigerian poultry products: plump broiler chickens, brown eggs in crates, day-old yellow chicks, live birds being handled by gloved hands, all in a clean commercial setting with NAFDAC-style quality assurance feel, professional food industry photography",
+      "name": "Our Services",
+      "copy": "Solar Project Development\nEnd-to-end development of utility-scale and distributed solar power projects, including site assessment, engineering design, permitting, financing, construction management, and commissioning.\n\nEnergy Infrastructure Consulting\nStrategic advisory services for businesses, government agencies, and investors seeking to transition to renewable energy. We provide feasibility studies, energy audits, regulatory compliance support, and project structuring.\n\nPower Purchase Agreements (PPAs)\nFlexible financing solutions through PPAs that enable businesses to access clean solar energy with minimal upfront capital investment, reducing electricity costs while meeting sustainability goals.\n\nOperation & Maintenance Services\nComprehensive O&M programs ensuring optimal performance and longevity of solar installations through preventive maintenance, performance monitoring, rapid response support, and system optimization.\n\nHybrid Energy Solutions\nIntegration of solar power with battery storage, diesel generators, and grid connections to provide reliable 24/7 power supply tailored to Nigeria's energy realities.\n\nCapacity Building & Training\nTechnical training programs for local communities and organizations to build renewable energy expertise and create sustainable employment opportunities in Nigeria's growing solar sector.",
+      "imagePrompt": "Dynamic collage-style composition showing multiple aspects of solar energy services in Nigeria: close-up of hands installing solar panels, engineers monitoring digital control systems on tablets, aerial view of commercial rooftop solar installation, Nigerian workers in training session, modern battery storage facility, all bathed in warm golden-hour lighting, professional commercial photography, rich colors and sharp details",
       "layout": "grid"
-    },
-    {
-      "id": "why-choose-us",
-      "name": "Why Choose MIKCO & SON'S",
-      "copy": "Why Choose MIKCO & SON'S POULTRY FARM?\n\nExperience & Expertise\nYears of poultry farming experience with proven results. We understand the Nigerian market and what our customers need.\n\nQuality Assurance\nEvery bird is raised in optimal conditions with quality feed, clean water, and proper veterinary care. We maintain the highest hygiene standards at every stage.\n\nFresh & Healthy\nOur products are always fresh because we control the entire process from breeding to delivery. No middlemen, no compromises.\n\nAffordable Pricing\nCompetitive prices without sacrificing quality. We offer value for money whether you're buying one chicken or a hundred.\n\nReliable Supply\nConsistent availability and dependable delivery. We keep our promises and meet deadlines, making us the preferred supplier for businesses.\n\nLocal Presence in Uyo\nConveniently located in Uyo, Akwa Ibom State. Easy to visit, easy to reach, and we understand our local community's needs.\n\nPersonalized Service\nWhether you're a small household or a large restaurant, we treat every customer with respect and attention. Your satisfaction matters to us.",
-      "imagePrompt": "Close-up of healthy Nigerian chickens with glossy feathers in a clean farm environment, farmer's hands gently holding a bird, blue sky in background, certificate or quality badge subtly visible, conveying trust and professional care in Akwa Ibom agricultural setting",
-      "layout": "cards"
     },
     {
       "id": "contact",
       "name": "Contact Us",
-      "copy": "Get in Touch with MIKCO & SON'S POULTRY FARM\n\nReady to order premium poultry products or have questions about our services? We're here to help!\n\nVisit Our Farm:\nATRAK BY REDEEM OFF UDOEKPOMKPO BY NWANIBA, UYO\nAkwa Ibom State, Nigeria\n\nCall Us:\n0806 326 6203\n\nBusiness Hours:\nMonday - Saturday: 7:00 AM - 6:00 PM\nSunday: 9:00 AM - 2:00 PM\n\nWhether you need a single chicken for your family dinner or bulk supply for your restaurant, contact us today. We deliver quality, freshness, and reliability with every order.\n\nFor bulk orders, special requests, or farm visits, please call ahead to ensure we can serve you better. We look forward to doing business with you!",
-      "imagePrompt": "Welcoming Nigerian poultry farm entrance with neat signage, green surroundings in Uyo, Akwa Ibom State, farm gate with contact information visible, professional agricultural business setting, inviting atmosphere with palm trees and clear blue sky",
-      "layout": "centered"
+      "copy": "Ready to power your future with clean, reliable solar energy? Let's discuss how Tamarau Power Infrastructure Co can deliver sustainable energy solutions tailored to your specific needs.\n\nWhether you're exploring renewable energy options for your business, seeking investment opportunities in Nigeria's solar sector, or need expert guidance on energy infrastructure development, our team is ready to assist you.\n\nReach out today for a consultation and discover how we can help you achieve energy independence while contributing to Nigeria's sustainable development goals.",
+      "imagePrompt": "Modern professional office reception area with large windows showing solar panels visible outside, warm natural lighting, contemporary Nigerian business interior with local artwork, sleek reception desk with company branding, potted plants, welcoming atmosphere, architectural photography, photorealistic rendering",
+      "layout": "default"
     }
   ],
   "contact": {
-    "phone": "0806 326 6203",
-    "email": "",
-    "address": "ATRAK BY REDEEM OFF UDOEKPOMKPO BY NWANIBA, UYO, Akwa Ibom State, Nigeria",
+    "phone": "+234 806 326 6203",
+    "email": "info@tamarau.org",
+    "address": "Atrak by Redeem Off Udoekpomkpo by Nwaniba, Uyo, Akwa Ibom State, Nigeria",
     "whatsapp": "https://wa.me/2348063266203"
   }
 }
