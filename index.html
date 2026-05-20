@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tamarau Power Infrastructure Co - Powering Nigeria's Energy Future with Sustainable Solar Solutions</title>
+    <title>Tamarau Power Infrastructure Co - Powering Nigeria's Future Through Sustainable Energy Solutions</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --color-primary: #0a121b;
-            --color-accent: #b68908;
-            --color-bg: #F6F4EE;
-            --color-text: #080E18;
-            --color-surface: #0c1623;
-            --color-secondary-accent: #607275;
-            --font-display: 'Fraunces', serif;
-            --font-body: 'Manrope', sans-serif;
-            --border-radius: 4px;
+            --color-primary: #091d2b;
+            --color-accent: #cd9b16;
+            --color-bg: #F5F2EE;
+            --color-text: #091829;
+            --color-surface: #0d1e3a;
+            --color-secondary-accent: #4c8f9d;
+            --font-display: 'Spectral', serif;
+            --font-body: 'Lato', sans-serif;
+            --border-radius: 2px;
         }
 
         * {
@@ -34,8 +34,7 @@
             font-family: var(--font-body);
             color: var(--color-text);
             background-color: var(--color-bg);
-            line-height: 1.7;
-            font-weight: 400;
+            line-height: 1.6;
         }
 
         h1, h2, h3, h4, h5, h6 {
@@ -55,47 +54,47 @@
             }
         }
 
+        /* Navigation */
         nav {
-            position: sticky;
+            position: fixed;
             top: 0;
-            background: rgba(246, 244, 238, 0.9);
+            left: 0;
+            right: 0;
+            background: rgba(9, 29, 43, 0.95);
             backdrop-filter: blur(10px);
             z-index: 1000;
-            border-bottom: 1px solid rgba(10, 18, 27, 0.08);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
 
         .nav-container {
             max-width: 1400px;
             margin: 0 auto;
-            padding: 1rem 2rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        .nav-brand {
+        .logo {
             font-family: var(--font-display);
-            font-size: 1.3rem;
+            font-size: 1.5rem;
             font-weight: 700;
-            color: var(--color-primary);
+            color: var(--color-accent);
             text-decoration: none;
-            letter-spacing: -0.02em;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
-            gap: 2.5rem;
-            align-items: center;
+            gap: 2rem;
         }
 
         .nav-links a {
+            color: #fff;
             text-decoration: none;
-            color: var(--color-text);
-            font-weight: 500;
-            font-size: 0.95rem;
+            font-weight: 400;
             transition: color 0.3s ease;
-            letter-spacing: 0.01em;
+            font-size: 0.95rem;
         }
 
         .nav-links a:hover {
@@ -106,21 +105,19 @@
             display: none;
             flex-direction: column;
             cursor: pointer;
-            gap: 5px;
-            z-index: 1001;
+            gap: 4px;
         }
 
         .mobile-menu-btn span {
-            width: 26px;
+            width: 25px;
             height: 3px;
-            background: var(--color-text);
+            background: #fff;
             transition: all 0.3s ease;
             transform-origin: center;
-            border-radius: 2px;
         }
 
         .mobile-menu-btn.active span:nth-child(1) {
-            transform: rotate(45deg) translate(7px, 7px);
+            transform: rotate(45deg) translate(6px, 6px);
         }
 
         .mobile-menu-btn.active span:nth-child(2) {
@@ -137,8 +134,8 @@
             right: -100%;
             width: 300px;
             height: calc(100vh - 70px);
-            background: var(--color-bg);
-            box-shadow: -4px 0 20px rgba(0,0,0,0.1);
+            background: var(--color-surface);
+            box-shadow: -2px 0 10px rgba(0,0,0,0.3);
             transition: right 0.3s ease;
             z-index: 999;
             padding: 2rem;
@@ -158,7 +155,7 @@
 
         .mobile-menu ul a {
             text-decoration: none;
-            color: var(--color-text);
+            color: #fff;
             font-size: 1.1rem;
             font-weight: 500;
             transition: color 0.3s ease;
@@ -170,286 +167,331 @@
             color: var(--color-accent);
         }
 
-        section {
-            padding: 80px 2rem;
-            animation: fadeUp 0.6s ease forwards;
-        }
-
-        section:nth-child(2) { animation-delay: 0s; }
-        section:nth-child(3) { animation-delay: 0.1s; }
-        section:nth-child(4) { animation-delay: 0.2s; }
-        section:nth-child(5) { animation-delay: 0.3s; }
-
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
+        /* Hero Section */
         #hero {
             position: relative;
             min-height: 100vh;
             display: flex;
             align-items: center;
-            justify-content: flex-start;
-            padding: 0;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            padding: 80px 2rem 48px;
             overflow: hidden;
+            animation: fadeUp 0.6s ease forwards;
         }
 
-        .hero-image {
+        #hero::before {
+            content: '';
             position: absolute;
             top: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            z-index: 1;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://images.pexels.com/photos/14096753/pexels-photo-14096753.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940');
+            background-size: cover;
+            background-position: center;
+            z-index: -2;
         }
 
-        .hero-overlay {
+        #hero::after {
+            content: '';
             position: absolute;
             top: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
+            right: 0;
+            bottom: 0;
             background: rgba(0, 0, 0, 0.55);
-            z-index: 2;
+            z-index: -1;
         }
 
         .hero-content {
-            position: relative;
-            z-index: 3;
-            color: #ffffff;
-            max-width: 1400px;
+            max-width: 900px;
             margin: 0 auto;
-            padding: 0 2rem;
-            width: 100%;
         }
 
         .hero-content h1 {
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-size: 3.5rem;
             margin-bottom: 1.5rem;
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+            color: var(--color-accent);
+        }
+
+        .hero-tagline {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            font-weight: 300;
         }
 
         .hero-content p {
-            font-size: clamp(1.1rem, 2vw, 1.35rem);
-            max-width: 700px;
-            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
             line-height: 1.8;
-            font-weight: 300;
-            text-shadow: 0 1px 4px rgba(0,0,0,0.3);
         }
 
         .cta-button {
             display: inline-block;
-            background: var(--color-accent);
-            color: #ffffff;
             padding: 1rem 2.5rem;
+            background: var(--color-accent);
+            color: var(--color-primary);
             text-decoration: none;
-            font-weight: 500;
-            font-size: 1.05rem;
+            font-weight: 700;
             border-radius: var(--border-radius);
             transition: all 0.3s ease;
-            letter-spacing: 0.02em;
-            box-shadow: 0 4px 12px rgba(182, 137, 8, 0.3);
+            box-shadow: 0 4px 15px rgba(205, 155, 22, 0.3);
         }
 
         .cta-button:hover {
-            background: #967209;
+            background: #e0ab1a;
             transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(182, 137, 8, 0.4);
+            box-shadow: 0 6px 20px rgba(205, 155, 22, 0.4);
         }
 
+        /* Section Styles */
+        section {
+            padding: 80px 2rem;
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        section:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        section:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        section:nth-child(4) {
+            animation-delay: 0.3s;
+        }
+
+        section:nth-child(5) {
+            animation-delay: 0.4s;
+        }
+
+        .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-primary);
+            position: relative;
+            display: inline-block;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--color-accent);
+        }
+
+        /* About Section */
         #about {
-            background: #ffffff;
+            background: #fff;
         }
 
-        .about-grid {
+        .about-content {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 4rem;
             align-items: center;
+            margin-top: 3rem;
         }
 
         .about-image {
             width: 100%;
-            height: 550px;
+            height: 500px;
             object-fit: cover;
             border-radius: var(--border-radius);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
         }
 
-        .about-content h2 {
-            font-size: clamp(2rem, 4vw, 3rem);
-            margin-bottom: 1.5rem;
-            color: var(--color-primary);
-            letter-spacing: -0.02em;
-        }
-
-        .about-content p {
-            margin-bottom: 1.3rem;
+        .about-text p {
             font-size: 1.05rem;
+            line-height: 1.8;
             color: var(--color-text);
-            opacity: 0.9;
         }
 
+        /* Services Section */
         #services {
-            background: var(--color-surface);
-            color: #ffffff;
-        }
-
-        #services h2 {
-            font-size: clamp(2rem, 4vw, 3rem);
-            margin-bottom: 3rem;
-            text-align: center;
-            color: #ffffff;
-            letter-spacing: -0.02em;
+            background: var(--color-bg);
         }
 
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2.5rem;
+            gap: 2rem;
+            margin-top: 3rem;
         }
 
         .service-card {
-            background: rgba(246, 244, 238, 0.05);
-            padding: 2.5rem;
+            background: #fff;
+            padding: 2rem;
             border-radius: var(--border-radius);
-            border: 1px solid rgba(182, 137, 8, 0.15);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
             transition: all 0.3s ease;
+            border-left: 4px solid var(--color-accent);
         }
 
         .service-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--color-accent);
-            background: rgba(246, 244, 238, 0.08);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
         }
 
         .service-card h3 {
-            font-size: 1.5rem;
+            font-size: 1.4rem;
+            color: var(--color-primary);
             margin-bottom: 1rem;
-            color: var(--color-accent);
-            letter-spacing: -0.01em;
         }
 
         .service-card p {
-            line-height: 1.8;
-            opacity: 0.9;
-            font-size: 1rem;
+            color: var(--color-text);
+            line-height: 1.7;
         }
 
+        /* Why Choose Us Section */
+        #why-choose-us {
+            background: #fff;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .why-card {
+            background: var(--color-bg);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            border-top: 3px solid var(--color-secondary-accent);
+            transition: all 0.3s ease;
+        }
+
+        .why-card:hover {
+            background: #fff;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .why-card h3 {
+            font-size: 1.3rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .why-card p {
+            color: var(--color-text);
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
         #contact {
-            background: #ffffff;
-        }
-
-        .contact-wrapper {
-            max-width: 900px;
-            margin: 0 auto;
+            background: var(--color-surface);
+            color: #fff;
             text-align: center;
         }
 
-        .contact-wrapper h2 {
-            font-size: clamp(2rem, 4vw, 3rem);
-            margin-bottom: 1.5rem;
-            color: var(--color-primary);
-            letter-spacing: -0.02em;
+        #contact h2 {
+            color: var(--color-accent);
+            display: block;
+            text-align: center;
+            margin: 0 auto 3rem;
         }
 
-        .contact-wrapper p {
+        #contact h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-content p {
             font-size: 1.1rem;
-            margin-bottom: 2.5rem;
             line-height: 1.8;
-            color: var(--color-text);
-            opacity: 0.9;
+            margin-bottom: 2rem;
         }
 
-        .contact-details {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
             margin-top: 3rem;
         }
 
         .contact-item {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            font-size: 1.05rem;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-item h3 {
+            color: var(--color-accent);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
         }
 
         .contact-item a {
-            color: var(--color-accent);
+            color: #fff;
             text-decoration: none;
-            font-weight: 500;
             transition: color 0.3s ease;
         }
 
         .contact-item a:hover {
-            color: var(--color-primary);
+            color: var(--color-accent);
         }
 
-        .contact-item strong {
-            color: var(--color-primary);
-            min-width: 80px;
-            text-align: right;
-        }
-
-        .whatsapp-button {
-            display: inline-block;
-            background: #25D366;
-            color: #ffffff;
-            padding: 1rem 2.5rem;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1.05rem;
-            border-radius: var(--border-radius);
-            margin-top: 2rem;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
-        }
-
-        .whatsapp-button:hover {
-            background: #1ebe57;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
-        }
-
+        /* WhatsApp Floating Button */
         .whatsapp-float {
             position: fixed;
             bottom: 30px;
             right: 30px;
-            background: #25D366;
-            color: #ffffff;
             width: 60px;
             height: 60px;
+            background: #25D366;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.8rem;
-            text-decoration: none;
-            box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
             z-index: 999;
             transition: all 0.3s ease;
+            text-decoration: none;
         }
 
         .whatsapp-float:hover {
             transform: scale(1.1);
-            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
         }
 
+        .whatsapp-float::before {
+            content: '💬';
+            font-size: 2rem;
+        }
+
+        /* Footer */
         footer {
             background: var(--color-primary);
-            color: rgba(255, 255, 255, 0.8);
+            color: #fff;
             text-align: center;
             padding: 2rem;
-            font-size: 0.95rem;
         }
 
+        footer p {
+            margin: 0;
+        }
+
+        /* Responsive */
         @media (max-width: 768px) {
             .nav-links {
                 display: none;
@@ -459,60 +501,54 @@
                 display: flex;
             }
 
-            section {
-                padding: 48px 1.5rem;
-            }
-
             .hero-content h1 {
                 font-size: 2.2rem;
             }
 
-            .hero-content p {
-                font-size: 1.05rem;
+            .hero-tagline {
+                font-size: 1.2rem;
             }
 
-            .about-grid {
+            section {
+                padding: 48px 1.5rem;
+            }
+
+            section h2 {
+                font-size: 2rem;
+            }
+
+            .about-content {
                 grid-template-columns: 1fr;
                 gap: 2rem;
             }
 
             .about-image {
-                height: 350px;
+                height: 300px;
             }
 
-            .services-grid {
+            .services-grid,
+            .why-grid {
                 grid-template-columns: 1fr;
-                gap: 1.5rem;
-            }
-
-            .service-card {
-                padding: 2rem;
-            }
-
-            .contact-item {
-                flex-direction: column;
-                gap: 0.5rem;
-            }
-
-            .contact-item strong {
-                text-align: center;
             }
 
             .whatsapp-float {
+                width: 50px;
+                height: 50px;
                 bottom: 20px;
                 right: 20px;
-                width: 55px;
-                height: 55px;
-                font-size: 1.6rem;
+            }
+
+            .whatsapp-float::before {
+                font-size: 1.5rem;
             }
         }
 
         @media (min-width: 769px) and (max-width: 1024px) {
-            section {
-                padding: 64px 2rem;
+            .hero-content h1 {
+                font-size: 3rem;
             }
 
-            .about-grid {
+            .about-content {
                 gap: 3rem;
             }
         }
@@ -521,11 +557,12 @@
 <body>
     <nav>
         <div class="nav-container">
-            <a href="#hero" class="nav-brand">Tamarau Power</a>
+            <a href="#hero" class="logo">Tamarau Power</a>
             <ul class="nav-links">
                 <li><a href="#hero">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose-us">Why Choose Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="mobile-menu-btn">
@@ -534,112 +571,139 @@
                 <span></span>
             </div>
         </div>
-        <div class="mobile-menu">
-            <ul>
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
     </nav>
 
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-choose-us">Why Choose Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
     <section id="hero">
-        <img src="https://images.pexels.com/photos/14096753/pexels-photo-14096753.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Solar farm in Nigeria" class="hero-image">
-        <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1>Tamarau Power Infrastructure Co</h1>
-            <p>Leading the renewable energy revolution in Nigeria with world-class solar power generation solutions. We design, develop, and deploy sustainable energy infrastructure that powers communities and businesses across the nation.</p>
-            <p>Partner with us to harness the abundant power of the Nigerian sun for reliable, clean, and cost-effective energy solutions.</p>
-            <a href="#contact" class="cta-button">Get Started</a>
+            <p class="hero-tagline">Powering Nigeria's Future Through Sustainable Energy Solutions</p>
+            <p>Welcome to Tamarau Power Infrastructure Co. We are Nigeria's trusted partner in solar energy generation and power infrastructure development. With expertise spanning oil & gas and renewable energy, we deliver reliable, sustainable power solutions that drive economic growth across Nigeria. From concept to commissioning, we engineer energy independence for businesses and communities.</p>
+            <a href="#contact" class="cta-button">Get Started Today</a>
         </div>
     </section>
 
     <section id="about">
-        <div class="container">
-            <div class="about-grid">
-                <img src="https://images.pexels.com/photos/14614266/pexels-photo-14614266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Tamarau Power team at work" class="about-image">
-                <div class="about-content">
-                    <h2>About Us</h2>
-                    <p>Tamarau Power Infrastructure Co (also operating as Tamarau Energy Generation Limited) is a pioneering solar project development company committed to transforming Nigeria's energy landscape. Based in Uyo, Akwa Ibom State, we specialize in comprehensive solar power infrastructure development, from initial feasibility studies to full-scale implementation and ongoing operations.</p>
-                    <p>Our expertise spans utility-scale solar farms, commercial and industrial rooftop installations, and hybrid energy solutions that integrate seamlessly with existing power infrastructure. We understand the unique energy challenges facing Nigerian businesses and communities, and we deliver solutions that are reliable, sustainable, and economically viable.</p>
-                    <p>With deep technical knowledge, strategic partnerships with global technology providers, and an unwavering commitment to excellence, Tamarau Power Infrastructure Co is not just building solar projects—we are building Nigeria's energy independence, one kilowatt at a time.</p>
+        <div class="section-container">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <img src="https://images.pexels.com/photos/37198880/pexels-photo-37198880.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Tamarau Power team of solar engineers" class="about-image">
+                <div class="about-text">
+                    <p>Tamarau Power Infrastructure Co (also trading as Tamarau Energy Generation Limited) stands at the forefront of Nigeria's energy transition. As experienced solar project developers with deep roots in the oil & gas sector, we combine decades of energy industry expertise with cutting-edge renewable technology. Based in Uyo, Akwa Ibom State, we serve clients across Nigeria, delivering turnkey solar installations, power infrastructure projects, and energy consulting services. Our mission is simple: to provide reliable, cost-effective, and environmentally responsible energy solutions that empower Nigerian businesses and communities to thrive. We understand Nigeria's unique energy challenges and opportunities, and we're committed to building a sustainable energy future for our nation.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <section id="services">
-        <div class="container">
+        <div class="section-container">
             <h2>Our Services</h2>
             <div class="services-grid">
                 <div class="service-card">
-                    <h3>Solar Project Development</h3>
-                    <p>End-to-end development of utility-scale and distributed solar power projects, including site assessment, engineering design, permitting, financing, construction management, and commissioning.</p>
+                    <h3>Solar Energy Generation</h3>
+                    <p>Design, installation, and commissioning of commercial and industrial solar power systems tailored to Nigerian grid conditions and your energy needs.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Energy Infrastructure Consulting</h3>
-                    <p>Strategic advisory services for businesses, government agencies, and investors seeking to transition to renewable energy. We provide feasibility studies, energy audits, regulatory compliance support, and project structuring.</p>
+                    <h3>Power Infrastructure Development</h3>
+                    <p>Comprehensive power project planning, from feasibility studies to full-scale implementation, ensuring reliable energy delivery.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Power Purchase Agreements (PPAs)</h3>
-                    <p>Flexible financing solutions through PPAs that enable businesses to access clean solar energy with minimal upfront capital investment, reducing electricity costs while meeting sustainability goals.</p>
+                    <h3>Energy Consulting</h3>
+                    <p>Expert guidance on energy optimization, cost reduction strategies, and transitioning to renewable energy sources for your business.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Operation & Maintenance Services</h3>
-                    <p>Comprehensive O&M programs ensuring optimal performance and longevity of solar installations through preventive maintenance, performance monitoring, rapid response support, and system optimization.</p>
+                    <h3>Project Management</h3>
+                    <p>End-to-end management of energy projects, ensuring on-time, on-budget delivery with the highest quality standards.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Maintenance & Support</h3>
+                    <p>Ongoing technical support, system monitoring, and preventive maintenance to maximize your energy investment's performance and lifespan.</p>
                 </div>
                 <div class="service-card">
                     <h3>Hybrid Energy Solutions</h3>
-                    <p>Integration of solar power with battery storage, diesel generators, and grid connections to provide reliable 24/7 power supply tailored to Nigeria's energy realities.</p>
+                    <p>Integration of solar, grid, and backup power systems for maximum reliability and cost efficiency in Nigeria's challenging power environment.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Capacity Building & Training</h3>
-                    <p>Technical training programs for local communities and organizations to build renewable energy expertise and create sustainable employment opportunities in Nigeria's growing solar sector.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us">
+        <div class="section-container">
+            <h2>Why Choose Tamarau Power</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <h3>Proven Expertise</h3>
+                    <p>Our team brings together deep experience in both traditional energy and renewable technologies, uniquely positioning us to deliver optimal solutions.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Nigerian Energy Specialists</h3>
+                    <p>We understand Nigeria's power challenges intimately and design systems that work reliably in our specific conditions.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Quality Assurance</h3>
+                    <p>We source only tier-1 components and employ international best practices in every installation.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Financial Savvy</h3>
+                    <p>Our solutions deliver measurable ROI, with typical payback periods of 3-5 years and decades of savings thereafter.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Full-Service Support</h3>
+                    <p>From initial assessment to years of post-installation support, we're your long-term energy partner.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Regulatory Compliance</h3>
+                    <p>We navigate Nigeria's energy regulations seamlessly, ensuring all projects meet NERC and other regulatory requirements.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <section id="contact">
-        <div class="container">
-            <div class="contact-wrapper">
-                <h2>Contact Us</h2>
-                <p>Ready to power your future with clean, reliable solar energy? Let's discuss how Tamarau Power Infrastructure Co can deliver sustainable energy solutions tailored to your specific needs.</p>
-                <p>Whether you're exploring renewable energy options for your business, seeking investment opportunities in Nigeria's solar sector, or need expert guidance on energy infrastructure development, our team is ready to assist you.</p>
-                <p>Reach out today for a consultation and discover how we can help you achieve energy independence while contributing to Nigeria's sustainable development goals.</p>
-                
-                <div class="contact-details">
+        <div class="section-container">
+            <h2>Get Started Today</h2>
+            <div class="contact-content">
+                <p>Ready to reduce your energy costs and gain power independence? Tamarau Power Infrastructure Co is here to help. Whether you're exploring solar options for the first time or ready to implement a comprehensive energy solution, our team of experts is ready to guide you through every step.</p>
+                <p>Schedule a free energy assessment and discover how much you could save with solar power. Let's build Nigeria's sustainable energy future together.</p>
+                <div class="contact-info">
                     <div class="contact-item">
-                        <strong>Phone:</strong>
-                        <a href="tel:+2348063266203">+234 806 326 6203</a>
+                        <h3>Visit Our Office</h3>
+                        <p>ATRAK BY REDEEM OFF UDOEKPOMKPO BY NWANIBA, UYO, Nigeria</p>
                     </div>
                     <div class="contact-item">
-                        <strong>Email:</strong>
-                        <a href="mailto:info@tamarau.org">info@tamarau.org</a>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+2348063266203">+234 806 326 6203</a></p>
                     </div>
                     <div class="contact-item">
-                        <strong>Address:</strong>
-                        <span>Atrak by Redeem Off Udoekpomkpo by Nwaniba, Uyo, Akwa Ibom State, Nigeria</span>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:info@tamarau.org">info@tamarau.org</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Business Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 2:00 PM</p>
                     </div>
                 </div>
-                
-                <a href="https://wa.me/2348063266203" class="whatsapp-button" target="_blank" rel="noopener">Chat on WhatsApp</a>
             </div>
         </div>
     </section>
 
-    <a href="https://wa.me/2348063266203" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M16 0C7.164 0 0 7.164 0 16c0 2.823.736 5.473 2.014 7.776L.069 31.293l7.739-2.028A15.925 15.925 0 0016 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm9.383 22.635c-.395.995-1.96 1.822-3.207 2.063-.856.162-1.974.293-5.737-1.23-4.818-1.947-7.922-6.854-8.162-7.171-.24-.317-1.947-2.591-1.947-4.941 0-2.35 1.23-3.504 1.667-3.982.437-.478.954-.598 1.273-.598.317 0 .636.003.914.017.293.014.686-.112 1.073.817.395 1.006 1.351 3.296 1.471 3.536.12.24.2.52.04.838-.16.317-.24.516-.478.795-.24.28-.503.624-.718.838-.24.24-.49.5-.21.98.28.478 1.247 2.057 2.677 3.332 1.84 1.64 3.392 2.15 3.872 2.391.478.24.755.2 1.034-.12.28-.317 1.195-1.394 1.514-1.872.317-.478.636-.398 1.073-.24.437.16 2.776 1.31 3.253 1.548.478.24.795.357.914.555.12.2.12 1.148-.277 2.144z" fill="white"/>
-        </svg>
-    </a>
+    <a href="https://wa.me/2348063266203" class="whatsapp-float" target="_blank" rel="noopener"></a>
 
     <footer>
-        <p>&copy; 2025 Tamarau Power Infrastructure Co. All rights reserved.</p>
+        <p>&copy; 2024 Tamarau Power Infrastructure Co. All rights reserved.</p>
     </footer>
 
     <script>
+        // Mobile menu toggle
         const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
         const mobileMenu = document.querySelector('.mobile-menu');
 
@@ -649,6 +713,7 @@
                 mobileMenu.classList.toggle('active');
             });
 
+            // Close mobile menu when clicking a link
             const mobileLinks = mobileMenu.querySelectorAll('a');
             mobileLinks.forEach(link => {
                 link.addEventListener('click', () => {
