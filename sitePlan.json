@@ -1,42 +1,49 @@
 {
   "businessName": "Tamarau Power Infrastructure Co",
   "industry": "Oil & Gas / Renewable Energy",
-  "tone": "professional, authoritative, sustainability-focused",
-  "tagline": "Powering Nigeria's Energy Future with Sustainable Solar Solutions",
+  "tone": "professional, authoritative, forward-thinking",
+  "tagline": "Powering Nigeria's Future Through Sustainable Energy Solutions",
   "sections": [
     {
       "id": "hero",
       "name": "Hero",
-      "copy": "Tamarau Power Infrastructure Co\n\nLeading the renewable energy revolution in Nigeria with world-class solar power generation solutions. We design, develop, and deploy sustainable energy infrastructure that powers communities and businesses across the nation.\n\nPartner with us to harness the abundant power of the Nigerian sun for reliable, clean, and cost-effective energy solutions.",
-      "imagePrompt": "Photorealistic aerial view of a large-scale solar farm in Nigeria with endless rows of blue photovoltaic panels stretching across red earth terrain under brilliant golden sunshine, modern transmission towers in the background, African landscape with scattered trees on the horizon, professional commercial photography, 8K ultra HD, vibrant and inspiring",
+      "copy": "Welcome to Tamarau Power Infrastructure Co. We are Nigeria's trusted partner in solar energy generation and power infrastructure development. With expertise spanning oil & gas and renewable energy, we deliver reliable, sustainable power solutions that drive economic growth across Nigeria. From concept to commissioning, we engineer energy independence for businesses and communities.",
+      "imagePrompt": "Photorealistic aerial view of a large-scale solar farm installation in Nigeria, rows of gleaming photovoltaic panels stretching across the landscape under bright West African sun, modern power infrastructure visible, professional energy sector photography, warm golden hour lighting, high-tech sustainable energy facility",
       "layout": "centered"
     },
     {
       "id": "about",
       "name": "About Us",
-      "copy": "Tamarau Power Infrastructure Co (also operating as Tamarau Energy Generation Limited) is a pioneering solar project development company committed to transforming Nigeria's energy landscape. Based in Uyo, Akwa Ibom State, we specialize in comprehensive solar power infrastructure development, from initial feasibility studies to full-scale implementation and ongoing operations.\n\nOur expertise spans utility-scale solar farms, commercial and industrial rooftop installations, and hybrid energy solutions that integrate seamlessly with existing power infrastructure. We understand the unique energy challenges facing Nigerian businesses and communities, and we deliver solutions that are reliable, sustainable, and economically viable.\n\nWith deep technical knowledge, strategic partnerships with global technology providers, and an unwavering commitment to excellence, Tamarau Power Infrastructure Co is not just building solar projects—we are building Nigeria's energy independence, one kilowatt at a time.",
-      "imagePrompt": "Professional corporate image showing Nigerian solar engineers in branded safety gear examining solar panel installation blueprints at a construction site, modern solar infrastructure visible in background, bright natural lighting, mix of technical equipment and green landscape, authentic African business setting, high-resolution corporate photography",
+      "copy": "Tamarau Power Infrastructure Co (also trading as Tamarau Energy Generation Limited) stands at the forefront of Nigeria's energy transition. As experienced solar project developers with deep roots in the oil & gas sector, we combine decades of energy industry expertise with cutting-edge renewable technology. Based in Uyo, Akwa Ibom State, we serve clients across Nigeria, delivering turnkey solar installations, power infrastructure projects, and energy consulting services. Our mission is simple: to provide reliable, cost-effective, and environmentally responsible energy solutions that empower Nigerian businesses and communities to thrive. We understand Nigeria's unique energy challenges and opportunities, and we're committed to building a sustainable energy future for our nation.",
+      "imagePrompt": "Professional photograph of Nigerian solar engineers and project managers in safety gear inspecting solar panel installations, modern renewable energy facility in Nigeria, team of diverse African professionals with tablets and blueprints, bright daylight, corporate energy sector photography, confident and competent atmosphere",
       "layout": "split"
     },
     {
       "id": "services",
       "name": "Our Services",
-      "copy": "Solar Project Development\nEnd-to-end development of utility-scale and distributed solar power projects, including site assessment, engineering design, permitting, financing, construction management, and commissioning.\n\nEnergy Infrastructure Consulting\nStrategic advisory services for businesses, government agencies, and investors seeking to transition to renewable energy. We provide feasibility studies, energy audits, regulatory compliance support, and project structuring.\n\nPower Purchase Agreements (PPAs)\nFlexible financing solutions through PPAs that enable businesses to access clean solar energy with minimal upfront capital investment, reducing electricity costs while meeting sustainability goals.\n\nOperation & Maintenance Services\nComprehensive O&M programs ensuring optimal performance and longevity of solar installations through preventive maintenance, performance monitoring, rapid response support, and system optimization.\n\nHybrid Energy Solutions\nIntegration of solar power with battery storage, diesel generators, and grid connections to provide reliable 24/7 power supply tailored to Nigeria's energy realities.\n\nCapacity Building & Training\nTechnical training programs for local communities and organizations to build renewable energy expertise and create sustainable employment opportunities in Nigeria's growing solar sector.",
-      "imagePrompt": "Dynamic collage-style composition showing multiple aspects of solar energy services in Nigeria: close-up of hands installing solar panels, engineers monitoring digital control systems on tablets, aerial view of commercial rooftop solar installation, Nigerian workers in training session, modern battery storage facility, all bathed in warm golden-hour lighting, professional commercial photography, rich colors and sharp details",
+      "copy": "**Solar Energy Generation**: Design, installation, and commissioning of commercial and industrial solar power systems tailored to Nigerian grid conditions and your energy needs.\n\n**Power Infrastructure Development**: Comprehensive power project planning, from feasibility studies to full-scale implementation, ensuring reliable energy delivery.\n\n**Energy Consulting**: Expert guidance on energy optimization, cost reduction strategies, and transitioning to renewable energy sources for your business.\n\n**Project Management**: End-to-end management of energy projects, ensuring on-time, on-budget delivery with the highest quality standards.\n\n**Maintenance & Support**: Ongoing technical support, system monitoring, and preventive maintenance to maximize your energy investment's performance and lifespan.\n\n**Hybrid Energy Solutions**: Integration of solar, grid, and backup power systems for maximum reliability and cost efficiency in Nigeria's challenging power environment.",
+      "imagePrompt": "Split image collage showing various aspects of solar energy projects in Nigeria: close-up of technician installing solar panels, control room with monitoring systems, solar inverters and batteries, construction of power infrastructure, all professional energy sector photography with Nigerian context, bright and technical",
       "layout": "grid"
     },
     {
+      "id": "why-choose-us",
+      "name": "Why Choose Tamarau Power",
+      "copy": "**Proven Expertise**: Our team brings together deep experience in both traditional energy and renewable technologies, uniquely positioning us to deliver optimal solutions.\n\n**Nigerian Energy Specialists**: We understand Nigeria's power challenges intimately and design systems that work reliably in our specific conditions.\n\n**Quality Assurance**: We source only tier-1 components and employ international best practices in every installation.\n\n**Financial Savvy**: Our solutions deliver measurable ROI, with typical payback periods of 3-5 years and decades of savings thereafter.\n\n**Full-Service Support**: From initial assessment to years of post-installation support, we're your long-term energy partner.\n\n**Regulatory Compliance**: We navigate Nigeria's energy regulations seamlessly, ensuring all projects meet NERC and other regulatory requirements.",
+      "imagePrompt": "Confident Nigerian solar project developer in professional attire standing in front of completed large-scale solar installation, modern renewable energy facility, successful project completion scene, professional corporate photography, inspiring and authoritative mood, Nigerian business context",
+      "layout": "cards"
+    },
+    {
       "id": "contact",
-      "name": "Contact Us",
-      "copy": "Ready to power your future with clean, reliable solar energy? Let's discuss how Tamarau Power Infrastructure Co can deliver sustainable energy solutions tailored to your specific needs.\n\nWhether you're exploring renewable energy options for your business, seeking investment opportunities in Nigeria's solar sector, or need expert guidance on energy infrastructure development, our team is ready to assist you.\n\nReach out today for a consultation and discover how we can help you achieve energy independence while contributing to Nigeria's sustainable development goals.",
-      "imagePrompt": "Modern professional office reception area with large windows showing solar panels visible outside, warm natural lighting, contemporary Nigerian business interior with local artwork, sleek reception desk with company branding, potted plants, welcoming atmosphere, architectural photography, photorealistic rendering",
-      "layout": "default"
+      "name": "Get Started Today",
+      "copy": "Ready to reduce your energy costs and gain power independence? Tamarau Power Infrastructure Co is here to help. Whether you're exploring solar options for the first time or ready to implement a comprehensive energy solution, our team of experts is ready to guide you through every step.\n\nSchedule a free energy assessment and discover how much you could save with solar power. Let's build Nigeria's sustainable energy future together.\n\n**Visit Our Office:**\nATRAK BY REDEEM OFF UDOEKPOMKPO BY NWANIBA, UYO.\n\n**Call Us:**\n+234 806 326 6203\n\n**Business Hours:**\nMonday - Friday: 8:00 AM - 5:00 PM\nSaturday: 9:00 AM - 2:00 PM",
+      "imagePrompt": "Modern professional office reception area in Nigeria, solar energy company branding visible, welcoming atmosphere with natural light, professional receptionist, solar panel display models, clean contemporary Nigerian business environment, approachable yet professional",
+      "layout": "centered"
     }
   ],
   "contact": {
     "phone": "+234 806 326 6203",
     "email": "info@tamarau.org",
-    "address": "Atrak by Redeem Off Udoekpomkpo by Nwaniba, Uyo, Akwa Ibom State, Nigeria",
+    "address": "ATRAK BY REDEEM OFF UDOEKPOMKPO BY NWANIBA, UYO, Nigeria",
     "whatsapp": "https://wa.me/2348063266203"
   }
 }
